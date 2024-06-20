@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.34928.147
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "03. Bubble Sort", "03. Bubble Sort\03. Bubble Sort.csproj", "{A426700F-B5EF-4EDB-AB4C-E78E8A0C343D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A426700F-B5EF-4EDB-AB4C-E78E8A0C343D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A426700F-B5EF-4EDB-AB4C-E78E8A0C343D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A426700F-B5EF-4EDB-AB4C-E78E8A0C343D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A426700F-B5EF-4EDB-AB4C-E78E8A0C343D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {460FBDA6-9522-4EEC-B518-C1173F3A025E}
+	EndGlobalSection
+EndGlobal
