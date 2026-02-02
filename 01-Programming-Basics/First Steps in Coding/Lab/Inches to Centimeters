@@ -1,0 +1,15 @@
+using System;
+
+namespace ConsoleApp15
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            double inches = double.Parse(Console.ReadLine());
+            
+            var cant = inches * 2.54;
+            Console.WriteLine(cant);
+        }
+    }
+}
