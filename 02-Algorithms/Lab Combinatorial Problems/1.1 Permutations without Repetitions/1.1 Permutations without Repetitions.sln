@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34511.84
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "1.1 Permutations without Repetitions", "1.1 Permutations without Repetitions\1.1 Permutations without Repetitions.csproj", "{8980BC0C-4BD2-47B3-9FFF-F9D238A88FD7}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "1.2 Permutations without Repetitions", "1.2 Permutations without Repetitions\1.2 Permutations without Repetitions.csproj", "{CA029A71-0789-4267-BC6E-6A222C1645AE}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "2. Permutations with Repetitions", "2. Permutations with Repetitions\2. Permutations with Repetitions.csproj", "{187FA450-1608-480A-8A5F-FE55567D1C24}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "3. Variations without Repetitions", "3. Variations without Repetitions\3. Variations without Repetitions.csproj", "{841AC1D2-761E-4992-B92D-7CF06CD60DDE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "4. Variations with Repetition", "4. Variations with Repetition\4. Variations with Repetition.csproj", "{C5D04C37-3FF1-4D91-9821-8FC2223E512B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "5. Combinations without Repetition", "5. Combinations without Repetition\5. Combinations without Repetition.csproj", "{25B26AD3-84BB-43AA-8282-FED006D1F274}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8980BC0C-4BD2-47B3-9FFF-F9D238A88FD7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8980BC0C-4BD2-47B3-9FFF-F9D238A88FD7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8980BC0C-4BD2-47B3-9FFF-F9D238A88FD7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8980BC0C-4BD2-47B3-9FFF-F9D238A88FD7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CA029A71-0789-4267-BC6E-6A222C1645AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA029A71-0789-4267-BC6E-6A222C1645AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA029A71-0789-4267-BC6E-6A222C1645AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA029A71-0789-4267-BC6E-6A222C1645AE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{187FA450-1608-480A-8A5F-FE55567D1C24}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{187FA450-1608-480A-8A5F-FE55567D1C24}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{187FA450-1608-480A-8A5F-FE55567D1C24}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{187FA450-1608-480A-8A5F-FE55567D1C24}.Release|Any CPU.Build.0 = Release|Any CPU
+		{841AC1D2-761E-4992-B92D-7CF06CD60DDE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{841AC1D2-761E-4992-B92D-7CF06CD60DDE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{841AC1D2-761E-4992-B92D-7CF06CD60DDE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{841AC1D2-761E-4992-B92D-7CF06CD60DDE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C5D04C37-3FF1-4D91-9821-8FC2223E512B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5D04C37-3FF1-4D91-9821-8FC2223E512B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5D04C37-3FF1-4D91-9821-8FC2223E512B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5D04C37-3FF1-4D91-9821-8FC2223E512B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{25B26AD3-84BB-43AA-8282-FED006D1F274}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{25B26AD3-84BB-43AA-8282-FED006D1F274}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{25B26AD3-84BB-43AA-8282-FED006D1F274}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{25B26AD3-84BB-43AA-8282-FED006D1F274}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C2737DD9-6B5C-4DAD-9E95-963A6E8DB217}
+	EndGlobalSection
+EndGlobal

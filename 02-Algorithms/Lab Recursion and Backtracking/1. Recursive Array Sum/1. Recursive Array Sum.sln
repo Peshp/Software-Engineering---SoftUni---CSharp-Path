@@ -1,0 +1,67 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34511.84
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "1. Recursive Array Sum", "1. Recursive Array Sum\1. Recursive Array Sum.csproj", "{E2308886-3946-458E-9C2F-0B9FC65F86BE}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "2. Recursive Drawing", "2. Recursive Drawing\2. Recursive Drawing.csproj", "{EDA4A21A-D85B-4415-AC83-22E5A4983DCE}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "3. Generating Vectors", "3. Generating Vectors\3. Generating Vectors.csproj", "{69A3F8D8-DFB5-40F9-B91E-12D3C3E57CC8}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "4. Recursive Factorial", "4. Recursive Factorial\4. Recursive Factorial.csproj", "{7EAC614A-4485-4816-8637-729169297C50}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "5.Find All Paths in a Labyrinth", "5.Find All Paths in a Labyrinth\5.Find All Paths in a Labyrinth.csproj", "{F97306BE-7EEC-41D6-AE14-4C1F3D43EFA1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "6. Queens Puzzle", "6. Queens Puzzle\6. Queens Puzzle.csproj", "{2B4C62C5-8FFC-4D5D-8CA5-40805A6D032E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "7. Fibonacci", "7. Recursive Fibonacci\7. Fibonacci.csproj", "{A228C81F-7DDF-4186-9E99-EEA83B2A6194}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "_7._Recursive_Fibonacci", "_7._Recursive_Fibonacci\_7._Recursive_Fibonacci.csproj", "{8FCD4CB2-8EAF-4167-803B-B1D8C3D8F6E2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E2308886-3946-458E-9C2F-0B9FC65F86BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E2308886-3946-458E-9C2F-0B9FC65F86BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E2308886-3946-458E-9C2F-0B9FC65F86BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E2308886-3946-458E-9C2F-0B9FC65F86BE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EDA4A21A-D85B-4415-AC83-22E5A4983DCE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EDA4A21A-D85B-4415-AC83-22E5A4983DCE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EDA4A21A-D85B-4415-AC83-22E5A4983DCE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EDA4A21A-D85B-4415-AC83-22E5A4983DCE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{69A3F8D8-DFB5-40F9-B91E-12D3C3E57CC8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{69A3F8D8-DFB5-40F9-B91E-12D3C3E57CC8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{69A3F8D8-DFB5-40F9-B91E-12D3C3E57CC8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{69A3F8D8-DFB5-40F9-B91E-12D3C3E57CC8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7EAC614A-4485-4816-8637-729169297C50}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7EAC614A-4485-4816-8637-729169297C50}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7EAC614A-4485-4816-8637-729169297C50}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7EAC614A-4485-4816-8637-729169297C50}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F97306BE-7EEC-41D6-AE14-4C1F3D43EFA1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F97306BE-7EEC-41D6-AE14-4C1F3D43EFA1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F97306BE-7EEC-41D6-AE14-4C1F3D43EFA1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F97306BE-7EEC-41D6-AE14-4C1F3D43EFA1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2B4C62C5-8FFC-4D5D-8CA5-40805A6D032E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B4C62C5-8FFC-4D5D-8CA5-40805A6D032E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B4C62C5-8FFC-4D5D-8CA5-40805A6D032E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B4C62C5-8FFC-4D5D-8CA5-40805A6D032E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A228C81F-7DDF-4186-9E99-EEA83B2A6194}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A228C81F-7DDF-4186-9E99-EEA83B2A6194}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A228C81F-7DDF-4186-9E99-EEA83B2A6194}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A228C81F-7DDF-4186-9E99-EEA83B2A6194}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8FCD4CB2-8EAF-4167-803B-B1D8C3D8F6E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8FCD4CB2-8EAF-4167-803B-B1D8C3D8F6E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8FCD4CB2-8EAF-4167-803B-B1D8C3D8F6E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8FCD4CB2-8EAF-4167-803B-B1D8C3D8F6E2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {99A5E3A6-D481-48B2-ACF4-A819E63F515F}
+	EndGlobalSection
+EndGlobal
