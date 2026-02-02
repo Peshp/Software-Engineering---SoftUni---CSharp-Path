@@ -1,0 +1,3 @@
+SELECT * FROM Employees2
+ORDER BY [Salary] DESC
+UPDATE Employees2 SET Salary *= 1.1
